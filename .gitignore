@@ -1,12 +1,6 @@
 # Local-only files (notes, drafts, scratch) — never committed
 /local/
 
-# Jekyll build output
-_site/
-.jekyll-cache/
-.jekyll-metadata
-.sass-cache/
-
 # Claude Code personal settings
 .claude/settings.local.json
 

@@ -1,44 +1,37 @@
 # CLAUDE.md
 
-Personal website for Sameer Shah, built with **Jekyll** and hosted on **GitHub Pages**.
+Root landing page for Sameer Shah's sites, hosted on **GitHub Pages** at
+`https://sameer-shah.github.io/`. This repo is only a **thin skeleton**: a profile photo and a
+list of links. All real content lives in other repos, each published as its own project site at
+`https://sameer-shah.github.io/<repo-name>/` (see `local/docs/website_setup.md` if present).
 
 ## How it builds and deploys
 
-- Pushing to `main` triggers `.github/workflows/jekyll-gh-pages.yml`, which builds with
-  `actions/jekyll-build-pages` (the GitHub Pages Jekyll 3.x gem set) and deploys. There is no
-  separate staging — **a push to `main` is a production deploy**.
-- Theme: `jekyll-theme-minimal` (set in `_config.yml`). It only provides a `default` layout.
-- No Gemfile, so there is no local build setup. Verify changes by reading the Liquid/Markdown
-  carefully, or check the Actions run after pushing.
+- Plain static files, no build step. Pushing to `main` runs `.github/workflows/pages.yml`, which
+  uploads **only the `site/` folder** and deploys it. There is no staging — **a push to `main` is
+  a production deploy**. Work on a branch.
+- Pages source must be set to **GitHub Actions** (Settings → Pages).
+- Anything outside `site/` (README, CLAUDE.md, `.claude/`, `local/`) is never published.
 
 ## Layout
 
 | Path | Purpose |
 |---|---|
-| `_config.yml` | Site title, logo, description, theme, `exclude` list |
-| `index.md` | Home page: profile picture + links to every page in `content/` |
-| `content/*.md` | One page per topic (about, contact, ds, photography, quotes, sports) |
-| `images/` | Site images (`profile_pic.JPG` is the logo) |
-| `style.css` | Currently empty and not linked from any page |
+| `site/index.html` | Landing page: profile photo + list of links |
+| `site/404.html` | Shared 404, also used by project sites without their own |
+| `site/style.css` | Styles for both pages |
+| `site/images/profile_pic.JPG` | Profile photo (also the favicon) |
 | `local/` | Git-ignored scratch space for drafts/notes. Never commit it. |
 
 ## Conventions
 
-- Pages are Markdown with YAML front matter (`title`, `date`).
-- Link between pages with `{% link content/<page>.md %}` so broken links fail the build.
-- When adding a page in `content/`, also add it to the list in `index.md`.
-- Use Jekyll **Liquid** syntax (`{{ page.var }}`, `{% for %}`), not Hugo syntax — the site was
-  migrated from Hugo and some leftovers may remain.
-- Keep `CLAUDE.md`, `local/` and `.claude/` in the `exclude` list in `_config.yml` so they are
-  not published.
-
-## Known issues
-
-- `content/quotes.md` still uses Hugo templating (`{{ .Params... }}`, `{{ range }}`), which
-  Jekyll does not understand — the quotes do not render. Should become
-  `{{ page.quote_of_the_day.text }}` / `{% for q in page.quotes %}`.
-- `index.md` uses `layout: home`, which `jekyll-theme-minimal` does not provide.
-- `style.css` is empty and unused.
+- To add a link, add an `<li>` to the `.links` list in `site/index.html`.
+- `index.html` uses relative paths; `404.html` uses absolute paths (`/style.css`) because it is
+  served at arbitrary URLs.
+- Don't create a folder in `site/` with the same name as another repo — it would shadow that
+  repo's project site.
+- Links to the website and apps still point at Netlify/Firebase; switch them to
+  `/<repo-name>/` as each repo moves to GitHub Pages.
 
 ## Git
 
