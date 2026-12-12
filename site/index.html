@@ -7,8 +7,27 @@
   <meta name="description" content="Personal website of Sameer Shah, an AI and ML leader, sports enthusiast and photographer.">
   <link rel="icon" href="images/profile_pic.JPG">
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
 </head>
 <body>
+  <button id="theme-toggle" type="button" aria-label="Toggle dark theme" title="Toggle theme">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+    </svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </button>
   <main>
     <header class="profile">
       <img class="avatar" src="images/profile_pic.JPG" alt="Sameer Shah">
@@ -17,7 +36,8 @@
         <p class="tagline">AI &amp; ML Leader · Sports Enthusiast · Photographer</p>
         <nav class="social">
           <a href="#about">About</a>
-          <a href="#publications">Publications</a>
+          <a href="#content">Content</a>
+          <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -42,7 +62,7 @@
 
     <!-- Pages of the content site (content repo: github.com/sameer-shah/content),
          served at /content/. -->
-    <section>
+    <section id="content">
       <h2><a href="content/">Content</a></h2>
       <ul class="grid">
         <li><a href="content/ds/">DS, ML &amp; AI</a></li>
@@ -55,7 +75,7 @@
     </section>
 
     <!-- One <li> per project repo. Switch to /<repo-name>/ once each is on GitHub Pages. -->
-    <section>
+    <section id="projects">
       <h2>Projects</h2>
       <ul class="projects">
         <li>
@@ -68,18 +88,6 @@
           <a href="https://trackiteasy-9v1se.web.app/">
             <strong>Track It Easy</strong>
             <span>Split expenses with groups and settle up.</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section id="publications">
-      <h2><a href="content/publications/">Publications</a></h2>
-      <ul class="projects">
-        <li>
-          <a href="https://patents.google.com/patent/US11113652B2/en">
-            <strong>System and method for a recommendation mechanism regarding store remodels</strong>
-            <span>US Patent 11,113,652 B2, granted Sep 2021 · Walmart Apollo LLC · with Nikesh Srivastava and Uruj Fatima</span>
           </a>
         </li>
       </ul>

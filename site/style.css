@@ -7,8 +7,20 @@
   --border: #d0d7de;
 }
 
+/* Dark palette. theme.js sets data-theme from the saved choice or the system setting; the media
+   query covers visitors without JavaScript. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --fg: #e6edf3;
+  --muted: #8d96a0;
+  --bg: #0d1117;
+  --card: #161b22;
+  --border: #30363d;
+}
+:root[data-theme="light"] { color-scheme: light; }
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --fg: #e6edf3;
     --muted: #8d96a0;
     --bg: #0d1117;
@@ -52,6 +64,25 @@ a { color: inherit; }
 }
 
 h1 { margin: 0; font-size: 2rem; }
+
+/* Theme toggle, pinned to the top-right corner (same spot as on the content site) */
+#theme-toggle {
+  position: absolute;
+  top: 15px;
+  right: 24px;
+  display: inline-flex;
+  padding: 0.25rem;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+#theme-toggle:hover, #theme-toggle:focus-visible { color: var(--fg); }
+#theme-toggle svg { width: 22px; height: 22px; }
+/* Show the moon in light mode and the sun in dark mode, as on the content site */
+#theme-toggle .sun { display: none; }
+:root[data-theme="dark"] #theme-toggle .sun { display: block; }
+:root[data-theme="dark"] #theme-toggle .moon { display: none; }
 
 .tagline { margin: 0.25rem 0 0.75rem; color: var(--muted); }
 
