@@ -10,18 +10,52 @@
 </head>
 <body>
   <main>
-    <img class="avatar" src="images/profile_pic.JPG" alt="Sameer Shah">
-    <h1>Sameer Shah</h1>
+    <header class="profile">
+      <img class="avatar" src="images/profile_pic.JPG" alt="Sameer Shah">
+      <div>
+        <h1>Sameer Shah</h1>
+        <p class="tagline">Data Scientist · Sports Enthusiast · Photographer</p>
+        <nav class="social">
+          <a href="https://www.linkedin.com/in/sameershah141/">LinkedIn</a>
+          <a href="https://www.instagram.com/pixels.by.sameer.shah/">Instagram</a>
+          <a href="mailto:sameerbipinshah@gmail.com">Email</a>
+        </nav>
+      </div>
+    </header>
 
-    <!-- One <li> per link. Projects in other repos live at /<repo-name>/ once moved to GitHub Pages. -->
-    <ul class="links">
-      <li><a href="https://sameershah141.netlify.app/">Website</a></li>
-      <li><a href="https://tic-tac-toe-universe-r7tss.web.app/">Tic-Tac-Toe</a></li>
-      <li><a href="https://trackiteasy-9v1se.web.app/">Track It Easy</a></li>
-      <li><a href="https://www.linkedin.com/in/sameershah141/">LinkedIn</a></li>
-      <li><a href="https://www.instagram.com/pixels.by.sameer.shah/">Instagram</a></li>
-      <li><a href="mailto:sameerbipinshah@gmail.com">Email</a></li>
-    </ul>
+    <!-- Pages of the content site (repo: sameer-shah-website). Switch these to
+         /sameer-shah-website/<page>/ once that repo is on GitHub Pages. -->
+    <section>
+      <h2><a href="https://sameershah141.netlify.app/">Website</a></h2>
+      <ul class="grid">
+        <li><a href="https://sameershah141.netlify.app/about/">About</a></li>
+        <li><a href="https://sameershah141.netlify.app/ds/">DS, ML &amp; AI</a></li>
+        <li><a href="https://sameershah141.netlify.app/sports/">Sports</a></li>
+        <li><a href="https://sameershah141.netlify.app/photography/">Photography</a></li>
+        <li><a href="https://sameershah141.netlify.app/til/">TIL</a></li>
+        <li><a href="https://sameershah141.netlify.app/quotes/">Quotes</a></li>
+        <li><a href="https://sameershah141.netlify.app/contact/">Contact</a></li>
+      </ul>
+    </section>
+
+    <!-- One <li> per project repo. Switch to /<repo-name>/ once each is on GitHub Pages. -->
+    <section>
+      <h2>Projects</h2>
+      <ul class="projects">
+        <li>
+          <a href="https://tic-tac-toe-universe-r7tss.web.app/">
+            <strong>Tic-Tac-Toe</strong>
+            <span>A browser tic-tac-toe game.</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://trackiteasy-9v1se.web.app/">
+            <strong>Track It Easy</strong>
+            <span>Split expenses with groups and settle up.</span>
+          </a>
+        </li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>

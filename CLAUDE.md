@@ -17,7 +17,7 @@ list of links. All real content lives in other repos, each published as its own 
 
 | Path | Purpose |
 |---|---|
-| `site/index.html` | Landing page: profile photo + list of links |
+| `site/index.html` | Landing page: header (photo left, name, social links), **Website** section (links to pages of the content site), **Projects** section (one card per project repo) |
 | `site/404.html` | Shared 404, also used by project sites without their own |
 | `site/style.css` | Styles for both pages |
 | `site/images/profile_pic.JPG` | Profile photo (also the favicon) |
@@ -25,7 +25,8 @@ list of links. All real content lives in other repos, each published as its own 
 
 ## Conventions
 
-- To add a link, add an `<li>` to the `.links` list in `site/index.html`.
+- To add a website page, add an `<li>` to the `.grid` list; to add a project, add an `<li>` with
+  a `<strong>` name and `<span>` description to the `.projects` list in `site/index.html`.
 - `index.html` uses relative paths; `404.html` uses absolute paths (`/style.css`) because it is
   served at arbitrary URLs.
 - Don't create a folder in `site/` with the same name as another repo — it would shadow that

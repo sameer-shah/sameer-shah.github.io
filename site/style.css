@@ -21,49 +21,93 @@
 
 body {
   margin: 0;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
   color: var(--fg);
   background: var(--bg);
 }
 
 main {
-  width: 100%;
-  max-width: 420px;
-  padding: 3rem 1.5rem;
-  text-align: center;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+a { color: inherit; }
+
+/* Header: photo on the left, name and links on the right */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
 }
 
 .avatar {
-  width: 140px;
-  height: 140px;
+  flex: none;
+  width: 150px;
+  height: 150px;
   border-radius: 50%;
   object-fit: cover;
 }
 
-h1 { margin: 1rem 0 2rem; font-size: 1.75rem; }
+h1 { margin: 0; font-size: 2rem; }
 
-.links {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+.tagline { margin: 0.25rem 0 0.75rem; color: var(--muted); }
+
+.social { display: flex; flex-wrap: wrap; gap: 1rem; }
+.social a { color: var(--muted); text-decoration: none; font-weight: 500; }
+.social a:hover, .social a:focus-visible { color: var(--fg); text-decoration: underline; }
+
+/* Sections */
+section { margin-bottom: 2.5rem; }
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+h2 a { text-decoration: none; }
+h2 a:hover, h2 a:focus-visible { color: var(--fg); }
+
+ul { list-style: none; margin: 0; padding: 0; }
+
+.grid {
   display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   gap: 0.75rem;
 }
 
+.projects { display: grid; gap: 0.75rem; }
+
+.grid a,
+.projects a,
 .links a {
   display: block;
   padding: 0.85rem 1rem;
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--card);
-  color: inherit;
   text-decoration: none;
   font-weight: 500;
 }
 
-.links a:hover,
-.links a:focus-visible { border-color: var(--muted); }
+.projects strong { display: block; }
+.projects span { color: var(--muted); font-weight: 400; font-size: 0.95rem; }
+
+.grid a:hover, .grid a:focus-visible,
+.projects a:hover, .projects a:focus-visible,
+.links a:hover, .links a:focus-visible { border-color: var(--muted); }
+
+/* 404 page */
+.links { display: grid; gap: 0.75rem; max-width: 240px; }
+
+/* Narrow screens: stack the header */
+@media (max-width: 520px) {
+  main { padding-top: 2.5rem; }
+  .profile { flex-direction: column; text-align: center; gap: 1rem; }
+  .social { justify-content: center; }
+  .avatar { width: 120px; height: 120px; }
+}
