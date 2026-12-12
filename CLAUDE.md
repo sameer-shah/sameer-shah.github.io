@@ -17,7 +17,7 @@ list of links. All real content lives in other repos, each published as its own 
 
 | Path | Purpose |
 |---|---|
-| `site/index.html` | Landing page: header (photo left, name, links to About/Contact), **About** section, **Content** section (links to pages of the content site), **Projects** section (one card per project repo), **Contact** section. About and Contact live only here, not in the content repo. |
+| `site/index.html` | Landing page: header (photo left, name, links to About/Contact), **About** section, **Publications** section (patents and papers, linking to `content/publications/`), **Content** section (links to pages of the content site), **Projects** section (one card per project repo), **Contact** section. About and Contact live only here, not in the content repo. |
 | `site/404.html` | Shared 404, also used by project sites without their own |
 | `site/style.css` | Styles for both pages |
 | `site/images/profile_pic.JPG` | Profile photo (also the favicon) |
