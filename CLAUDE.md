@@ -33,7 +33,8 @@ list of links. All real content lives in other repos, each published as its own 
 - Don't create a folder in `site/` with the same name as another repo — it would shadow that
   repo's project site.
 - Content links point at the content repo's Pages site (`content/<page>/`). Project links
-  still point at Firebase; switch them to `<repo-name>/` as each repo moves to GitHub Pages.
+  use `<repo-name>/` once the repo is on GitHub Pages (e.g. `fractals_geometric/`); the rest
+  still point at Firebase until they move.
 
 ## Git
 
