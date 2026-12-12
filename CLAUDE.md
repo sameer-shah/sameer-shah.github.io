@@ -31,8 +31,8 @@ list of links. All real content lives in other repos, each published as its own 
   served at arbitrary URLs.
 - Don't create a folder in `site/` with the same name as another repo — it would shadow that
   repo's project site.
-- Links to the website and apps still point at Netlify/Firebase; switch them to
-  `/<repo-name>/` as each repo moves to GitHub Pages.
+- Website links point at the content repo's Pages site (`content/<page>/`). Project links
+  still point at Firebase; switch them to `<repo-name>/` as each repo moves to GitHub Pages.
 
 ## Git
 
