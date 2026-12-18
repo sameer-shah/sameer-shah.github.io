@@ -38,4 +38,7 @@ list of links. All real content lives in other repos, each published as its own 
 
 ## Git
 
-- Default branch: `main`. Commit only when asked; remember that pushing deploys the site.
+- Default branch: `main`. Pushing deploys the site.
+- **Local commits are fine whenever useful, but always ask before pushing to any remote** — in
+  this repo and in the sibling repos it links to (`content`, `samsan_tic_tac_toe`, fractals, etc.).
+  A request to make changes is not approval to push; ask each time.
