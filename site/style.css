@@ -148,9 +148,3 @@ ul { list-style: none; margin: 0; padding: 0; }
 #about a { text-underline-offset: 2px; }
 #about p + p { margin-top: 0.75rem; }
 
-/* About: work experience */
-.experience { display: grid; gap: 1rem; margin: 1rem 0; }
-.experience li { padding-left: 0.85rem; border-left: 2px solid var(--border); }
-.experience strong { font-weight: 600; }
-.experience .when { color: var(--muted); font-size: 0.9rem; margin-left: 0.35rem; }
-.experience .role { display: block; color: var(--muted); font-size: 0.95rem; margin-bottom: 0.25rem; }
